@@ -1,0 +1,12 @@
+.product-card{position:relative;min-width:0;min-height:325px;background:#fff;padding:0 7px 8px;display:flex;flex-direction:column;align-items:stretch;border:0;box-shadow:none;overflow:hidden}
+.product-image-link{height:174px;background:#fff;display:flex;justify-content:center;align-items:flex-start;overflow:hidden;position:relative}
+.product-image{height:168px;width:100%;max-width:100%;object-fit:contain;object-position:center;transition:.2s}
+.product-card:hover .product-image{transform:translateY(-3px)}
+.tag-sale{position:absolute;z-index:2;left:4px;top:13px;background:#2d86dd;color:#fff;border-radius:3px;padding:4px 10px;font-size:10px}
+.favorite-btn{position:absolute;z-index:2;right:5px;top:12px;color:#b4c8e9;font-size:22px;background:transparent}
+.favorite-btn.active{color:#e15362}.product-title-link{font-size:12px;font-weight:600;color:#222;margin-top:7px;line-height:1.35;min-height:32px}
+.product-category-label{font-size:10px;line-height:1.5;color:#8d96aa}.product-prices{display:flex;align-items:center;gap:7px;margin:8px 0;font-size:14px;color:#222}
+.product-prices del{font-size:9px;color:#aab1c1}.card-actions{height:32px;display:grid;grid-template-columns:1fr 35px;background:#f0f3f8}
+.card-actions a,.card-actions button{font-size:10px;color:#59647a;display:flex;align-items:center;justify-content:center}.card-actions button{border-left:1px solid #fff;color:#aebed9;font-size:14px}
+.card-actions.cart-only{display:block}.card-actions.cart-only button{width:100%;height:100%;gap:7px;border:0;color:#59647a}.card-actions.cart-only button span{font-size:10px}
+@media(max-width:600px){.product-image-link{height:150px}.product-image{height:145px}.product-title-link{font-size:11px}}

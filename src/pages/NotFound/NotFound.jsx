@@ -1,0 +1,2 @@
+import React from'react';import{Link}from'react-router-dom';import{useShop}from'../../context/ShopContext';import{tr}from'../../i18n';import'./NotFound.css';
+export const NotFound=()=>{const{language}=useShop();return <div className="page-wrapper"><div className="not-found-card"><b className="not-found-code">404</b><h1>{tr(language,'pageNotFound')}</h1><Link to="/" className="go-home-btn">{tr(language,'goHome')}</Link></div></div>};

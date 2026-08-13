@@ -1,0 +1,12 @@
+import React,{useState} from 'react';
+import {Link} from 'react-router-dom';
+import {useShop} from '../../context/ShopContext';
+import {Banner} from '../../components/Banner/Banner';
+import {ProductCard} from '../../components/ProductCard/ProductCard';
+import {Loader} from '../../components/Loader/Loader';
+import {tr} from '../../i18n';
+import './Home.css';
+const brands=['Apple','ASUS','Honor','HTC','Huawei','Lenovo','LG','Meizu','Nokia','Samsung','Sony','Xiaomi','ZTE'];
+const starts=[0,36,72,108];
+const ProductSection=({title,start,products})=><section className="catalog-strip">{title&&<h2>{title}</h2>}<div className="home-products">{products.slice(start,start+12).map(p=><ProductCard key={p.id} product={p}/>)}</div><Link to="/catalog" className="catalog-link">Catalog →</Link></section>;
+export const Home=()=>{const {products,loading,language}=useShop();const [brand,setBrand]=useState(localStorage.getItem('isharlotka_brand')||'Apple');const choose=x=>{setBrand(x);localStorage.setItem('isharlotka_brand',x)};const titles=['',tr(language,'accessories'),tr(language,'hits'),tr(language,'prints')];return <div className="home-page"><div className="container"><Banner/><div className="strip-tabs brand-tabs">{brands.map(x=><button className={brand===x?'active':''} onClick={()=>choose(x)} key={x}>{x}</button>)}</div><p className="chosen-brand">{brand}: {tr(language,'available')}</p>{loading?<Loader text="Loading..."/>:starts.map((start,i)=><React.Fragment key={start}><ProductSection title={titles[i]} start={start} products={products}/>{i===1&&<div className="subscribe-line"><span>Newsletter — 90% sale</span><input placeholder="E-mail"/><button>OK</button></div>}</React.Fragment>)}<section className="home-reviews"><h2>{tr(language,'reviews')}</h2><div><article><b>Anna</b><span>★★★★★</span><p>Excellent print quality and fast delivery.</p></article><article><b>Maksim</b><span>★★★★★</span><p>The case matches the preview and feels premium.</p></article><article><b>Darya</b><span>★★★★★</span><p>Bright colors and a very comfortable case.</p></article></div></section></div></div>};

@@ -1,0 +1,46 @@
+.not-found-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 60px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 550px;
+  margin: 50px auto;
+}
+
+.not-found-code {
+  font-size: 80px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.not-found-title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.not-found-desc {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 28px;
+}
+
+.not-found-home-btn {
+  background-color: var(--bg-secondary);
+  color: var(--text-white);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: var(--radius-md);
+}
+
+.not-found-home-btn:hover {
+  background-color: var(--accent);
+}

@@ -1,0 +1,56 @@
+.favorites-title {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: 20px;
+}
+
+.favorites-info-bar {
+  margin-bottom: 24px;
+  font-size: 15px;
+  color: var(--text-muted);
+}
+
+.favorites-empty-card {
+  background-color: var(--bg-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+  padding: 60px 30px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 600px;
+  margin: 40px auto;
+}
+
+.empty-favorites-icon {
+  font-size: 54px;
+  margin-bottom: 16px;
+}
+
+.empty-favorites-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.empty-favorites-desc {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+.explore-catalog-btn {
+  background-color: var(--accent);
+  color: var(--text-white);
+  font-size: 15px;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: var(--radius-md);
+}
+
+.explore-catalog-btn:hover {
+  background-color: var(--accent-hover);
+}
